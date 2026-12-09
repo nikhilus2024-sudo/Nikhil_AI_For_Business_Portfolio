@@ -12,7 +12,7 @@ I developed several important technical skills, including data preprocessing, da
 and datavisualization. I learned how to prepare datasets, select appropriate machine learning algorithms, evaluate model performance, and improve results
 by adjusting model parameters. I also gained experience understanding how different algorithms work and identifying which models are appropriate for different types of problems.<br>
 
-These projects helped me understand that machine learning involves more than simply building a model. It requires understanding the data, selecting the right<br> approach, testing the results, and continuously improving the model. The knowledge and practical experience I gained from these assignments will help me apply<br> machine learning techniques to real-world business and technology challenges. In my professional career, I can use these skills to analyze data,<br> 
+These projects helped me understand that machine learning involves more than simply building a model. It requires understanding the data, selecting the right approach, testing the results, and continuously improving the model. The knowledge and practical experience I gained from these assignments will help me apply machine learning techniques to real-world business and technology challenges. In my professional career, I can use these skills to analyze data,
 identify patterns, make data-driven decisions, automate processes, and develop solutions that improve efficiency and productivity.<br>
 
 ##AI Statement
