@@ -4,7 +4,8 @@ Applied AI Solutions for Business and Technology<br>
 Nikhil Donthineni<br>
 
 ##Reflection
-Throughout these seven projects, I gained a better understanding of machine learning concepts and how they can be applied to solve real-world problems.<br> 
+
+Throughout these seven projects, I gained a better understanding of machine learning concepts and how they can be applied to solve real-world problems.
 Each project introduced different machine learning techniques, starting with the fundamentals of machine learning and progressing to more advanced topics
 such as classification, Support Vector Machines, Decision Trees, dimensionality reduction, artificial neural networks, and Natural Language Processing (NLP).<br>
 
@@ -16,9 +17,10 @@ These projects helped me understand that machine learning involves more than sim
 identify patterns, make data-driven decisions, automate processes, and develop solutions that improve efficiency and productivity.<br>
 
 ##AI Statement
-I used Generative AI as a learning and support tool throughout these projects. It helped me understand machine learning concepts, clarify Python programming<br> questions, troubleshoot coding errors, and better understand the purpose of different algorithms and their outputs. I also used AI to get explanations<br> 
-of technical concepts such as classification, model evaluation, decision trees, neural networks, and natural language processing. AI assistance helped<br>
-me approach challenging topics step by step and improve my understanding of the assignments. However, I reviewed the explanations, worked through the project<br> requirements, and used my own judgment to understand the code and results. Overall, Generative AI supported my learning process and helped me become more<br>
+
+I used Generative AI as a learning and support tool throughout these projects. It helped me understand machine learning concepts, clarify Python programming questions, troubleshoot coding errors, and better understand the purpose of different algorithms and their outputs. I also used AI to get explanations 
+of technical concepts such as classification, model evaluation, decision trees, neural networks, and natural language processing. AI assistance helped
+me approach challenging topics step by step and improve my understanding of the assignments. However, I reviewed the explanations, worked through the project requirements, and used my own judgment to understand the code and results. Overall, Generative AI supported my learning process and helped me become more
 confident in applying machine learning concepts to practical problems.<br>
 
 ##Projects completed in this course:<br>
