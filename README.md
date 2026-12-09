@@ -18,10 +18,7 @@ identify patterns, make data-driven decisions, automate processes, and develop s
 
 ##AI Statement
 
-I used Generative AI as a learning and support tool throughout these projects. It helped me understand machine learning concepts, clarify Python programming questions, troubleshoot coding errors, and better understand the purpose of different algorithms and their outputs. I also used AI to get explanations 
-of technical concepts such as classification, model evaluation, decision trees, neural networks, and natural language processing. AI assistance helped
-me approach challenging topics step by step and improve my understanding of the assignments. However, I reviewed the explanations, worked through the project requirements, and used my own judgment to understand the code and results. Overall, Generative AI supported my learning process and helped me become more
-confident in applying machine learning concepts to practical problems.<br>
+I used Generative AI, specifically Google Gemini, as a learning and support tool throughout these projects. Gemini helped me understand machine learning concepts, clarify Python programming questions, troubleshoot coding errors, and interpret model outputs. It also provided explanations of different machine learning algorithms, including classification, Support Vector Machines, Decision Trees, Artificial Neural Networks, and Natural Language Processing. I used AI assistance to improve my understanding of the concepts and work through challenging parts of the assignments. I reviewed the explanations and applied what I learned while completing the projects. Overall, Google Gemini helped support my learning process and strengthened my understanding of practical machine learning applications.<br>
 
 ##Projects completed in this course:<br>
 Project 1 Chapter 1: Machine Learning Review<br>
