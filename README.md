@@ -5,7 +5,7 @@ Nikhil Donthineni<br>
 
 ##Reflection
 Throughout these seven projects, I gained a better understanding of machine learning concepts and how they can be applied to solve real-world problems.<br> 
-Each project introduced different machine learning techniques, starting with the fundamentals of machine learning and progressing to more advanced topics<br>
+Each project introduced different machine learning techniques, starting with the fundamentals of machine learning and progressing to more advanced topics
 such as classification, Support Vector Machines, Decision Trees, dimensionality reduction, artificial neural networks, and Natural Language Processing (NLP).<br>
 
 I developed several important technical skills, including data preprocessing, data analysis, model training, model evaluation, hyperparameter tuning, <br>
