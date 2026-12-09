@@ -8,9 +8,9 @@ Throughout these seven projects, I gained a better understanding of machine lear
 Each project introduced different machine learning techniques, starting with the fundamentals of machine learning and progressing to more advanced topics
 such as classification, Support Vector Machines, Decision Trees, dimensionality reduction, artificial neural networks, and Natural Language Processing (NLP).<br>
 
-I developed several important technical skills, including data preprocessing, data analysis, model training, model evaluation, hyperparameter tuning, <br>
-and datavisualization. I learned how to prepare datasets, select appropriate machine learning algorithms, evaluate model performance, and improve results<br>
-by adjusting model parameters. I also gained experience understanding how different algorithms work and identifying which models are appropriate for different<br> types of problems.<br>
+I developed several important technical skills, including data preprocessing, data analysis, model training, model evaluation, hyperparameter tuning,
+and datavisualization. I learned how to prepare datasets, select appropriate machine learning algorithms, evaluate model performance, and improve results
+by adjusting model parameters. I also gained experience understanding how different algorithms work and identifying which models are appropriate for different types of problems.<br>
 
 These projects helped me understand that machine learning involves more than simply building a model. It requires understanding the data, selecting the right<br> approach, testing the results, and continuously improving the model. The knowledge and practical experience I gained from these assignments will help me apply<br> machine learning techniques to real-world business and technology challenges. In my professional career, I can use these skills to analyze data,<br> 
 identify patterns, make data-driven decisions, automate processes, and develop solutions that improve efficiency and productivity.<br>
